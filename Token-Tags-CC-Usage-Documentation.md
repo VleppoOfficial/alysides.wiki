@@ -2,37 +2,6 @@ The Token Tags CC is a custom CryptoConditions contract made for the Alysides Cu
 
 Token Tags can be used on any chain where the [ac\_cc](https://docs.komodoplatform.com/basic-docs/antara/antara-setup/antara-customizations.html#ac-cc) parameter, and the [Tokens CC](https://docs.komodoplatform.com/basic-docs/antara/antara-api/tokens.html), are enabled.
 
-# Table of Contents
-
-*   [Table of Contents](#TokenTagsModule-TableofContents)
-*   [Summary](#TokenTagsModule-Summary)
-*   [Token Tags Module Flow](#TokenTagsModule-TokenTagsModuleFlow)
-*   [Methods](#TokenTagsModule-Methods)
-    *   [tokentagaddress](#TokenTagsModule-tokentagaddress)
-        *   [Arguments](#TokenTagsModule-Arguments)
-        *   [Response](#TokenTagsModule-Response)
-            *   [📌 Examples](#TokenTagsModule-📌Examples)
-    *   [tokentagcreate](#TokenTagsModule-tokentagcreate)
-        *   [Arguments](#TokenTagsModule-Arguments.1)
-        *   [Response](#TokenTagsModule-Response.1)
-            *   [📌 Examples](#TokenTagsModule-📌Examples.1)
-    *   [tokentaghistory](#TokenTagsModule-tokentaghistory)
-        *   [Arguments](#TokenTagsModule-Arguments.2)
-        *   [Response](#TokenTagsModule-Response.2)
-            *   [📌 Examples](#TokenTagsModule-📌Examples.2)
-    *   [tokentaginfo](#TokenTagsModule-tokentaginfo)
-        *   [Arguments](#TokenTagsModule-Arguments.3)
-        *   [Response](#TokenTagsModule-Response.3)
-            *   [📌 Examples](#TokenTagsModule-📌Examples.3)
-    *   [tokentaglist](#TokenTagsModule-tokentaglist)
-        *   [Arguments](#TokenTagsModule-Arguments.4)
-        *   [Response](#TokenTagsModule-Response.4)
-            *   [📌 Examples](#TokenTagsModule-📌Examples.4)
-    *   [tokentagupdate](#TokenTagsModule-tokentagupdate)
-        *   [Arguments](#TokenTagsModule-Arguments.5)
-        *   [Response](#TokenTagsModule-Response.5)
-            *   [📌 Examples](#TokenTagsModule-📌Examples.5)
-
 # Summary
 
 The Token Tags CC allows to attach amendable linked list data sets (“tags”) to any valid token created by the Tokens CC.
@@ -43,17 +12,17 @@ To create a token tag, 100% of the token supply must be owned by the transaction
 
 # Token Tags CC Flow
 
-*   Use [tokentagcreate](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685192/Token+Tags+Module#tokentagcreate) to create a token tag for the specified token
+*   Use [tokentagcreate](https://github.com/VleppoOfficial/alysides/wiki/Token-Tags-CC-Usage-Documentation#tokentagcreate) to create a token tag for the specified token
     
     *   The resulting transaction id is called `tokentagtxid` and it is used as a reference for further updates
         
-*   Use [tokentagupdate](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685192/Token+Tags+Module#tokentagupdate) to update the specified token tag, as long as enough tokens are owned
+*   Use [tokentagupdate](https://github.com/VleppoOfficial/alysides/wiki/Token-Tags-CC-Usage-Documentation#tokentagupdate) to update the specified token tag, as long as enough tokens are owned
     
-*   The [tokentaghistory](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685192/Token+Tags+Module#tokentaghistory) method allow to discover all updates of a specified token tag ID.
+*   The [tokentaghistory](https://github.com/VleppoOfficial/alysides/wiki/Token-Tags-CC-Usage-Documentation#tokentaghistory) method allow to discover all updates of a specified token tag ID.
     
-*   The [tokentaginfo](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685192/Token+Tags+Module#tokentaginfo) method reveals public information for any or all available token tags.
+*   The [tokentaginfo](https://github.com/VleppoOfficial/alysides/wiki/Token-Tags-CC-Usage-Documentation#tokentaginfo) method reveals public information for any or all available token tags.
     
-*   The [tokentaglist](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685192/Token+Tags+Module#tokentaglist) method reveals a full list of all available token tags for the specified token ID.
+*   The [tokentaglist](https://github.com/VleppoOfficial/alysides/wiki/Token-Tags-CC-Usage-Documentation#tokentaglist) method reveals a full list of all available token tags for the specified token ID.
     
 
 # Methods
