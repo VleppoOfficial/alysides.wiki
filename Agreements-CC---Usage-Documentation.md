@@ -6,7 +6,7 @@ Agreements can be created on any chain where the [ac\_cc](https://docs.komodopla
 
 *   [Table of Contents](#AgreementsModule-TableofContents)
 *   [Summary](#AgreementsModule-Summary)
-*   [Agreements Module Flow](#AgreementsModule-AgreementsModuleFlow)
+*   [Agreements CC Flow](#AgreementsModule-AgreementsCCFlow)
 *   [Methods](#AgreementsModule-Methods)
     *   [agreementaccept](#AgreementsModule-agreementaccept)
         *   [Arguments](#AgreementsModule-Arguments)
