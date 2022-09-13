@@ -10,26 +10,26 @@ In addition to the base functionality, the module provides many other features s
 
 # Agreements CC Flow
 
-*   Use [agreementcreate](#AgreementsModule-agreementcreate) to create an offer to establish an agreement
+*   Use [agreementcreate](https://github.com/VleppoOfficial/alysides/wiki/Agreements-CC---Usage-Documentation#agreementcreate) to create an offer to establish an agreement
     
     *   A valid offer requires a designated recipient pubkey in the transaction's op\_return
         
     *   The transaction id is called `offertxid` and it is used as a reference to the offer and (if accepted) contract data
         
-*   Use [agreementstopoffer](#AgreementsModule-agreementstopoffer) to shut down an `offertxid` made using your pubkey or with your pubkey as the designated recipient
+*   Use [agreementstopoffer](https://github.com/VleppoOfficial/alysides/wiki/Agreements-CC---Usage-Documentation#agreementstopoffer) to shut down an `offertxid` made using your pubkey or with your pubkey as the designated recipient
     
 
-*   Use [agreementaccept](#AgreementsModule-agreementaccept) to accept a `offertxid` with your pubkey as the designated recipient
+*   Use [agreementaccept](https://github.com/VleppoOfficial/alysides/wiki/Agreements-CC---Usage-Documentation#agreementaccept) to accept a `offertxid` with your pubkey as the designated recipient
     
     *   The returned transaction id is the `agreementtxid` and it will be the reference for this agreement used by most of the other methods
         
-*   Use [agreementamend](#AgreementsModule-agreementamend) to create a offer to update an existing `agreementtxid`
+*   Use [agreementamend](https://github.com/VleppoOfficial/alysides/wiki/Agreements-CC---Usage-Documentation#agreementamend) to create a offer to update an existing `agreementtxid`
     
 
-*   Use [agreementclose](#AgreementsModule-agreementclose) to create a offer to close an existing `agreementtxid`
+*   Use [agreementclose](https://github.com/VleppoOfficial/alysides/wiki/Agreements-CC---Usage-Documentation#agreementclose) to create a offer to close an existing `agreementtxid`
     
 
-*   Use [agreementdispute](#AgreementsModule-agreementdispute) to dispute an existing `agreementtxid`, [agreementstopdispute](#AgreementsModule-agreementstopdispute) to cancel the resulting dispute, or [agreementresolve](#AgreementsModule-agreementresolve) to solve the dispute.
+*   Use [agreementdispute](https://github.com/VleppoOfficial/alysides/wiki/Agreements-CC---Usage-Documentation#agreementdispute) to dispute an existing `agreementtxid`, [agreementstopdispute](https://github.com/VleppoOfficial/alysides/wiki/Agreements-CC---Usage-Documentation#agreementstopdispute) to cancel the resulting dispute, or [agreementresolve](https://github.com/VleppoOfficial/alysides/wiki/Agreements-CC---Usage-Documentation#agreementresolve) to solve the dispute.
     
 
 # Methods
