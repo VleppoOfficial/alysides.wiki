@@ -67,32 +67,32 @@ Agreements can be created on any chain where the [ac\_cc](https://docs.komodopla
 
 # Summary
 
-The Agreements Module is an on-chain bilateral contract management system. The module can be used for proposing, accepting, updating, settling and closing either contracts contained purely on-chain, or hashed [Ricardian contracts](https://en.wikipedia.org/wiki/Ricardian_contract) stored elsewhere.
+The Agreements CC is an on-chain bilateral contract management system. The module can be used for proposing, accepting, updating, settling and closing either contracts contained purely on-chain, or hashed [Ricardian contracts](https://en.wikipedia.org/wiki/Ricardian_contract) stored elsewhere.
 
 In addition to the base functionality, the module provides many other features such as a deposit escrow, fully functional dispute resolution using a mutually appointed arbitrator, invoices and subcontracting (linking to other contracts created using Agreements as master contracts).
 
-# Agreements Module Flow
+# Agreements CC Flow
 
-*   Use [agreementcreate](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685185/Agreements+Module#agreementcreate) to create an offer to establish an agreement
+*   Use [agreementcreate](#AgreementsModule-agreementcreate) to create an offer to establish an agreement
     
     *   A valid offer requires a designated recipient pubkey in the transaction's op\_return
         
     *   The transaction id is called `offertxid` and it is used as a reference to the offer and (if accepted) contract data
         
-*   Use [agreementstopoffer](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685185/Agreements+Module#agreementstopoffer) to shut down an `offertxid` made using your pubkey or with your pubkey as the designated recipient
+*   Use [agreementstopoffer](#AgreementsModule-agreementstopoffer) to shut down an `offertxid` made using your pubkey or with your pubkey as the designated recipient
     
 
-*   Use [agreementaccept](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685185/Agreements+Module#agreementaccept) to accept a `offertxid` with your pubkey as the designated recipient
+*   Use [agreementaccept](#AgreementsModule-agreementaccept) to accept a `offertxid` with your pubkey as the designated recipient
     
     *   The returned transaction id is the `agreementtxid` and it will be the reference for this agreement used by most of the other methods
         
-*   Use [agreementamend](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685185/Agreements+Module#agreementamend) to create a offer to update an existing `agreementtxid`
+*   Use [agreementamend](#AgreementsModule-agreementamend) to create a offer to update an existing `agreementtxid`
     
 
-*   Use [agreementclose](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685185/Agreements+Module#agreementclose) to create a offer to close an existing `agreementtxid`
+*   Use [agreementclose](#AgreementsModule-agreementclose) to create a offer to close an existing `agreementtxid`
     
 
-*   Use [agreementdispute](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685185/Agreements+Module#agreementdispute) to dispute an existing `agreementtxid`, [agreementstopdispute](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685185/Agreements+Module#agreementstopdispute) to cancel the resulting dispute, or [agreementresolve](https://vleppo.atlassian.net/wiki/spaces/VLEPPO/pages/62685185/Agreements+Module#agreementresolve) to solve the dispute.
+*   Use [agreementdispute](#AgreementsModule-agreementdispute) to dispute an existing `agreementtxid`, [agreementstopdispute](#AgreementsModule-agreementstopdispute) to cancel the resulting dispute, or [agreementresolve](#AgreementsModule-agreementresolve) to solve the dispute.
     
 
 # Methods
